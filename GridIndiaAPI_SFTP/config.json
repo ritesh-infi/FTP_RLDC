@@ -1,0 +1,33 @@
+{
+    "api": {
+        "url": "https://gateway.grid-india.in/POSOCO/reports/1.0/WebAccessAPI/GetUtilityExternalSharedData?apikey=b8476349-b84a-40fd-bda6-e223d5cb0125",
+        "method": "POST",
+        "headers": {
+            "Content-Type": "application/json",
+            "Authorization": "Basic dXNyX1BPTkRJQ0hFUlJZOldiZXNJbnRlQDE3MTI1MA=="
+        },
+        "request_data": {
+            "Date": "13-10-2025",
+            "SchdRevNo": -1,
+            "UserName": "usr_PONDICHERRY",
+            "UtilAcronymList": [],
+            "UtilRegionIdList": []
+        },
+        "timeout": 30
+    },
+    "ftp": {
+        "host": "103.235.106.243",
+        "username": "ptcftp",
+        "password": "ptc@#FTP198#",
+        "port": 5793,
+        "remote_directory": "/uploads/"
+    },
+    "schedule": {
+        "interval_minutes": 30,
+        "enabled": true
+    },
+    "logging": {
+        "level": "INFO",
+        "file": "grid_india_fetcher.log"
+    }
+}

@@ -1,0 +1,12 @@
+2025-10-17 14:33:22,325 - INFO - Fetching data from API: https://gateway.grid-india.in/POSOCO/reports/1.0/WebAccessAPI/GetUtilityExternalSharedData?apikey=b8476349-b84a-40fd-bda6-e223d5cb0125
+2025-10-17 14:33:22,380 - ERROR - Error fetching data from API: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2025-10-17 14:33:22,460 - INFO - Connected (version 2.0, client OpenSSH_8.9p1)
+2025-10-17 14:33:23,059 - INFO - Authentication (password) successful!
+2025-10-17 14:33:23,359 - INFO - [chan 0] Opened sftp connection (server version 3)
+2025-10-17 14:33:23,768 - INFO - [chan 0] sftp session closed.
+2025-10-17 14:51:26,306 - INFO - Fetching data from API: https://gateway.grid-india.in/POSOCO/reports/1.0/WebAccessAPI/GetUtilityExternalSharedData?apikey=b8476349-b84a-40fd-bda6-e223d5cb0125
+2025-10-17 14:51:26,346 - ERROR - Error fetching data from API: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2025-10-17 14:51:26,433 - INFO - Connected (version 2.0, client OpenSSH_8.9p1)
+2025-10-17 14:51:27,045 - INFO - Authentication (password) successful!
+2025-10-17 14:51:27,887 - INFO - [chan 0] Opened sftp connection (server version 3)
+2025-10-17 14:51:28,294 - INFO - [chan 0] sftp session closed.
